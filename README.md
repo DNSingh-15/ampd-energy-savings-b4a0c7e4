@@ -9,14 +9,41 @@ This repository contains a **React frontend** and a **Node.js backend** for trac
 ### Requirements
 
 - Node.js v18.19.0
-- npm v9+
+- npm v9+ (or yarn)
+- Git
 
 ---
 
-### Install & Run
+### Installation
 
 1. **Clone the repository**
 
 ```bash
-git clone https://github.com/<your-username>/<repo-name>.git
-cd <repo-name>
+git clone https://github.com/DNSingh-15/ampd-energy-savings-b4a0c7e4.git
+cd ampd-energy-savings-b4a0c7e4
+```
+
+## 2. Install Dependencies
+
+1. **Install backend dependencies**
+```
+cd backend
+npm install
+```
+
+2. **Install frontend dependencies**
+
+```
+cd client
+npm install
+```
+
+3. **Install Main dependencies**
+```
+npm install
+```
+
+## 3. Run Project
+```
+npm run dev
+```
