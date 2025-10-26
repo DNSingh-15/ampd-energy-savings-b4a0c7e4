@@ -1,0 +1,22 @@
+# Node modules
+node_modules/
+client/node_modules
+backend/node_modules
+
+**/node_modules/
+
+# Logs
+logs
+*.log
+npm-debug.log*
+
+# Build
+dist/
+build/
+client/build/
+
+# OS files
+.DS_Store
+
+# Env files
+.env
